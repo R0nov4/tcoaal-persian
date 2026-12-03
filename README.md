@@ -113,7 +113,7 @@
 </div>
 
 ```text
-File:   TCOAAL_Persian_Patch_Setup.exe
+File:   TCOAAL_Persian_Patch_v1.0.exe
 SHA256: fcc1d1af830542e6db701513210e8379162d403cd15b402059a5164658fd4982
 ```
 
@@ -127,7 +127,7 @@ SHA256: fcc1d1af830542e6db701513210e8379162d403cd15b402059a5164658fd4982
 <div dir="ltr">
 
 ```powershell
-certutil -hashfile TCOAAL_Persian_Patch_Setup.exe SHA256
+certutil -hashfile TCOAAL_Persian_Patch_v1.0.exe SHA256
 ```
 
 </div>
