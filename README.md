@@ -12,7 +12,7 @@
 
 [![Download Latest Release](https://img.shields.io/badge/⬇_Download-Latest%20Release-blueviolet?style=for-the-badge)](../../releases/latest)
 [![X / Twitter](https://img.shields.io/badge/X-@Pl4ybo1-000000?style=for-the-badge&logo=x)](https://x.com/Pl4ybo1)
-[![Telegram](https://img.shields.io/badge/Telegram-Channel-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/YOUR_CHANNEL_HERE)
+[![Telegram](https://img.shields.io/badge/Telegram-Channel-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Pl4ybo1s)
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%20PC-0078D6?style=flat-square&logo=windows&logoColor=white)
 ![Language](https://img.shields.io/badge/Language-فارسی-239120?style=flat-square)
@@ -96,8 +96,7 @@
 1. روی **More info** کلیک کنید.
 2. سپس دکمه **Run anyway** را بزنید.
 
-🔍 **گزارش اسکن VirusTotal:** [مشاهده نتیجه اسکن](https://www.virustotal.com/gui/file/fcc1d1af830542e6db701513210e8379162d403cd15b402059a5164658fd4982/detection)
-
+🔍 **گزارش اسکن VirusTotal:** [مشاهده نتیجه اسکن](https://www.virustotal.com/gui/file/fcc1d1af830542e6db701513210e8379162d403cd15b402059a5164658fd4982/detection) *(برای باز شدن در تب جدید، Ctrl+کلیک)*
 <table dir="rtl" width="100%">
   <tr>
     <td width="60" align="center">❗</td>
@@ -115,7 +114,7 @@
 
 ```text
 File:   TCOAAL_Persian_Patch_Setup.exe
-SHA256: [SHA256_HASH_HERE]
+SHA256: fcc1d1af830542e6db701513210e8379162d403cd15b402059a5164658fd4982
 ```
 
 <details dir="rtl">
