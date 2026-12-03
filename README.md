@@ -166,7 +166,7 @@ certutil -hashfile TCOAAL_Persian_Patch_Setup.exe SHA256
 اگر هنگام نصب مشکلی داشتید یا در ترجمه غلط تایپی دیدید، از این راه‌ها خبر بدهید:
 
 [![X](https://img.shields.io/badge/X-@Pl4ybo1-000000?style=flat-square&logo=x)](https://x.com/Pl4ybo1)
-[![Telegram](https://img.shields.io/badge/Telegram-Channel-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/YOUR_CHANNEL_HERE)
+[![Telegram](https://img.shields.io/badge/Telegram-Channel-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/Pl4ybo1s)
 
 </div>
 
